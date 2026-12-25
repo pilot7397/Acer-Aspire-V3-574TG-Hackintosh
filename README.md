@@ -66,6 +66,8 @@ With the BIOS trackpad mode on **Basic**, the trackpad runs over PS/2. On **Adva
 
 `-vi2c-force-polling` does not help here, because VoodooI2C only applies it to GPIO interrupts and this trackpad uses an APIC one.
 
+**Dual booting:** the trackpad and keyboard also work in Windows 10 and Ubuntu on the same laptop with the BIOS on Advanced, so there is no need to switch modes between systems.
+
 With this config, the trackpad will not work in macOS if the BIOS is set to Basic.
 
 ## Setup
