@@ -1,0 +1,5 @@
+.DS_Store
+._*
+HfsPlus.efi
+/EFI/Microsoft/
+/EFI/ubuntu/
